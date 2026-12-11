@@ -1,6 +1,7 @@
 body {
   background: gray;
   font-family: sans-serif;
+  font-size: 16px;
 }
 
 .card {
@@ -13,8 +14,15 @@ body {
 .content,
 .button-container {
   background: dodgerblue;
+  margin: 12px;
 }
 
 button {
   background: white;
+  display: block;
+  text-align:center ;
+  margin: auto;
+}
+.button-container {
+  text-align: center;
 }
